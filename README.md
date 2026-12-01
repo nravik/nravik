@@ -1,6 +1,6 @@
 # Hi, I'm Ravi Kumar N 👋
 
-**Analytics Lead | Data Strategy & Product | Dubai, UAE**
+**Product Analytics Lead | Data Strategy & AI | Dubai, UAE**
 
 I am a data & analytics professional with strong experience in enterprise data platforms,
 analytics functions, and data products across Financial Services, Aviation, Fintech, Manufacturing and Tech.
