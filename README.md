@@ -8,17 +8,18 @@ What I do best:
 
 - Product management** — discovery, roadmaps, prioritisation, experimentation (A/B testing, cohort analysis) and measuring impact
 - Product analytics** — KPI frameworks, adoption and engagement analysis, self-service analytics that cut manual reporting by 80%
-- Data products** — data modelling, metadata and governance, APIs, pipelines processing 10M+ records a day at 99.5% accuracy
-- I in practice** — GenAI/LLM workflows, RAG and evaluation, applied to real analyst and business problems
+- Data products — data modelling, metadata and governance, APIs, pipelines processing 10M+ records a day at 99.5% accuracy
+- AI — GenAI/LLM workflows, RAG and evaluation, applied to real analyst and business problems
 
 Earlier I was a Product Manager at Digital.ai, where experimentation lifted active feature usage by 12%, and did product analytics at JPMorgan Chase. I'm a Tableau Ambassador and co-lead the Bengaluru Tableau User Group.
 
-Tools I reach for: SQL, Python, PySpark, Tableau, Power BI, Snowflake, Bid data, AWS, React and Node.js.
+Tools I reach for: SQL, Python, PySpark, Tableau, Power BI, Snowflake, Big data, AWS, React and Node.js.
 
 Interested in product and analytics leadership roles in data & AI. Find me on [LinkedIn](https://www.linkedin.com/in/nravik/).
 
 ## 📫 How to reach me
 - LinkedIn: (https://www.linkedin.com/in/nravik)
 - Email - ravi071011@gmail.com
+- Tableau Public - https://public.tableau.com/app/profile/ravi.kumar.n
 
 Thank you!!
