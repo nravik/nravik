@@ -1,4 +1,4 @@
-Hi, I'm Ravi Kumar N
+Hi, I am Ravi
 
 Product Manager — Data, Analytics & AI Products | Dubai, UAE**
 
